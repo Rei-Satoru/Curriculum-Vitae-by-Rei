@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Waktu pembuatan: 12 Nov 2025 pada 13.29
+-- Waktu pembuatan: 15 Nov 2025 pada 12.27
 -- Versi server: 11.5.2-MariaDB-log
 -- Versi PHP: 8.1.10
 
@@ -45,7 +45,7 @@ CREATE TABLE `biodata` (
 --
 
 INSERT INTO `biodata` (`id`, `nama`, `gelar`, `tempat_tanggal_lahir`, `alamat`, `email`, `telepon`, `deskripsi`, `pengalaman`, `foto`) VALUES
-(1, 'Rei', 'S1 Teknik Informatika', 'Xianzhou Luofu, 10 Desember 1995', 'Jl. Astral Express No. 01, Xianzhou Luofu, China', 'dan.naga@gmail.com', '08123456789', 'Mahasiswa alumni program studi Teknik Informatika Universitas Pendidikan Vidyadhara dengan IPK 3.90.\r\n\r\nMempunyai segudang pengalaman dan bekerja sebagai Asisten Ahli pada Program Studi Ilmu Komputer Sumeru Academia University.', '9 Tahun', 'profile.jpg');
+(1, 'Rei', 'S1 Teknik Informatika', 'Xianzhou Luofu, 10 Desember 1995', 'Jl. Astral Express No. 01, Xianzhou Luofu, China', 'dan.naga@gmail.com', '08123456789', 'Mahasiswa alumni program studi Teknik Informatika Universitas Pendidikan Vidyadhara dengan IPK 3.90.\r\n\r\nMempunyai segudang pengalaman dan bekerja sebagai Kepala Divisi pada perusahaan Sumeru Corporation.', '9 Tahun', 'profile.jpg');
 
 -- --------------------------------------------------------
 
